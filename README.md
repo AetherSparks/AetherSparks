@@ -60,7 +60,7 @@
 ## 🎵 Spotify
 
 <div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=zhqrgtwyx0xz99hd4q97oadoy&count=3&unique=true&width=600&interactive=true" alt="Spotify recently played"  />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=zhqrgtwyx0xz99hd4q97oadoy&width=600&radius=25&unique=1" alt="Spotify recently played"  />
 </div>
 
 ---
